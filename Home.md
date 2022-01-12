@@ -15,6 +15,7 @@ Welcome to the h5netcdf wiki!
     * set `version` in [h5netcdf/setup.py](https://github.com/h5netcdf/h5netcdf/blob/master/setup.py) to the wanted version
     * update CHANGELOG.rst if necessary
     * add/update sections to README.rst (or documentation) if necessary
+    * check all needed dependencies are listed in setup.py
 2. Create release
     * draft [new github release](https://github.com/h5netcdf/h5netcdf/releases/new)
     * tag version (eg `v0.11.0`) `@ Target: master`
