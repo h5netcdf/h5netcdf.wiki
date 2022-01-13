@@ -3,8 +3,8 @@ Welcome to the h5netcdf wiki!
 # Contribution Guidelines
 
 - New features and changes should be added via Pull Requests from forks for contributors as well as maintainers.
-- Pull Requests should have at least one approval.
-- Self merges without approval are allowed for repository maintenance and hotfixes.
+- Pull Requests should have at least one approval (once the maintainer count has increased). 
+- Self merges without approval are allowed for repository maintenance, hotfixes and if the code changes do not affect functionality.
 - Directly pushing to the repository main branch should only be used as a last resort.
 - Releases should be introduced via Pull Request and approved. Exception: Patch release after hotfix. 
 
