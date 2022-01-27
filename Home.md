@@ -11,8 +11,7 @@ Welcome to the h5netcdf wiki!
 # Release Workflow
 
 1. Create release commit (can be done per PullRequest for more visibility)
-    * set `__version__` in [h5netcdf/h5netcdf/core.py](https://github.com/h5netcdf/h5netcdf/blob/master/h5netcdf/core.py) to the wanted version (eg. `0.11.0`)
-    * set `version` in [h5netcdf/setup.py](https://github.com/h5netcdf/h5netcdf/blob/master/setup.py) to the wanted version
+    * versioning is done via `setuptools_scm` 
     * update CHANGELOG.rst if necessary
     * add/update sections to README.rst (or documentation) if necessary
     * check all needed dependencies are listed in setup.py
