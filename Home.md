@@ -40,3 +40,19 @@ netcdf4-python quirks:
 - `_Netcdf4Dimid` gets attached to all data variables if a 2D coordinate variable is created  and any variable is written/file is reopened for append, see https://github.com/Unidata/netcdf4-python/issues/1104
 - unlimited variable dimensions are reported as current size of the dimension scale, even if the variable's underlying `DATASPACE` dimension is smaller (eg.0)   
 
+# legacyapi vs new api feature comparison
+| feature | legacyapi | new api | type |
+|---------|-----------|---------|------|
+| 1D boolean indexer  | &#9745;  | &#9744; | Variable/Dataset |
+| resize on write  | &#9745; | &#9744; | <br> Dimension <br> Variable/Dataset |
+| resize dimension | only current dimension | <br> dimension and <br> all connected variables | <br> Dimension <br> Variable/Dataset |
+| group name | name only | full path | Group |
+| phony_dims | kwarg | kwarg | Dimension | 
+| decode_vlen_strings | &#9745; | kwarg | Variable/Dataset |
+| chunk sizes | `h5netcdf` | kwarg | Variable/Dataset |
+| <br> dimension `.size` <br> returns | <br> max size dimension <br> and connected variables | size dimension | Dimension
+| valid netcdf | kwarg | kwarg | <br> Attribute <br> Variable/Dataset |
+| <br> `h5py.Empty` <br> string attrs <br> returns | `b""` | `b""` | Attribute |
+| endian | &#9745; | &#9744; | Variable/Dataset |
+| track order | &#9744; | &#9744; | <br> File/Group <br> Dataset |
+
