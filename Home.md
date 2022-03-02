@@ -17,7 +17,7 @@ Welcome to the h5netcdf wiki!
     * check all needed dependencies are listed in setup.py
 2. Create release
     * draft [new github release](https://github.com/h5netcdf/h5netcdf/releases/new)
-    * tag version (eg `v0.11.0`) `@ Target: master`
+    * tag version (eg `v0.11.0`) `@ Target: main`
     * set release title (eg. `release 0.11.0`)
     * add release description (eg. `bugfix-release`), tbd.
 
